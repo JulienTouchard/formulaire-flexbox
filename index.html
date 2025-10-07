@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulaire flexbox</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <form action="#" name="upload" method="post" enctype="multipart/form-data">
+        <div>
+            <input type="text" placeholder="Nom" name="nom">
+            <span class="error"></span>
+        </div>
+        <div>
+            <input type="text" placeholder="Prénom" name="prenom">
+            <span class="error"></span>
+        </div>
+        <div>
+            <input type="email" placeholder="Email" name="email">
+            <span class="error"></span>
+        </div>
+        <div>
+            <input type="text" placeholder="Titre" name="titre">
+            <span class="error"></span>
+        </div>
+        <div>
+            <textarea name="descriptif">Descriptif</textarea>
+            <span class="error"></span>
+        </div>
+        <div>
+            <input type="file" name="file">
+            <span class="error"></span>
+        </div>
+        <div>
+            <input type="checkbox" name="check" id="check">
+            <label for="check">J'accepte les conditions blabla</label>
+            <span class="error"></span>
+        </div>
+        <div>
+            <input type="submit" name="submit" value="Submit">
+            <span class="error"></span>
+        </div>
+    </form>
+</body>
+
+</html>
